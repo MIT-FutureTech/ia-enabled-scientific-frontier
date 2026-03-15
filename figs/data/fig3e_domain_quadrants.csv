@@ -1,0 +1,29 @@
+domain,quadrant,count,total,percentage
+Other,superior,12,83,14.457831325301203
+Other,high_performance,62,83,74.69879518072288
+Other,cost_efficient,2,83,2.4096385542168677
+Other,inferior,7,83,8.433734939759036
+Earth & Space Sciences,superior,74,193,38.34196891191709
+Earth & Space Sciences,high_performance,60,193,31.088082901554404
+Earth & Space Sciences,cost_efficient,42,193,21.761658031088082
+Earth & Space Sciences,inferior,17,193,8.808290155440414
+Physical Modeling Sciences,superior,80,369,21.680216802168022
+Physical Modeling Sciences,high_performance,114,369,30.89430894308943
+Physical Modeling Sciences,cost_efficient,95,369,25.745257452574528
+Physical Modeling Sciences,inferior,80,369,21.680216802168022
+Life Sciences,superior,20,251,7.968127490039841
+Life Sciences,high_performance,162,251,64.5418326693227
+Life Sciences,cost_efficient,10,251,3.9840637450199203
+Life Sciences,inferior,59,251,23.50597609561753
+Engineering,superior,9,59,15.254237288135593
+Engineering,high_performance,22,59,37.28813559322034
+Engineering,cost_efficient,5,59,8.47457627118644
+Engineering,inferior,23,59,38.983050847457626
+Environmental & Agricultural Sciences,superior,9,33,27.27272727272727
+Environmental & Agricultural Sciences,high_performance,21,33,63.63636363636363
+Environmental & Agricultural Sciences,cost_efficient,1,33,3.0303030303030303
+Environmental & Agricultural Sciences,inferior,2,33,6.0606060606060606
+Economic Sciences,superior,33,134,24.62686567164179
+Economic Sciences,high_performance,71,134,52.98507462686567
+Economic Sciences,cost_efficient,1,134,0.7462686567164178
+Economic Sciences,inferior,29,134,21.641791044776117
